@@ -1,2 +1,2 @@
-# Lab1
-Lab1,Yatsenko Stepan,Ri-61
+# RR
+Rozrakhunkova robota,Yatsenko Stepan,Ri-61
